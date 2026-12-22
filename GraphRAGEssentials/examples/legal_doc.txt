@@ -1,0 +1,42 @@
+STATUTE OF THE STATE OF VERIDIA
+CHAPTER 42: THE DIGITAL PRIVACY AND DATA PROTECTION ACT OF 2025
+
+ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF VERIDIA
+
+SECTION 1. SHORT TITLE AND PURPOSE
+(a) This Act may be cited as the "Veridia Digital Privacy and Data Protection Act of 2025."
+(b) The purpose of this Act is to establish clear standards for the collection, processing, storage, and transfer of personal data belonging to residents of the State of Veridia, to safeguard consumer rights in digital commerce, and to impose accountability on entities that suffer unauthorized data disclosures.
+
+SECTION 2. DEFINITIONS
+For the purposes of this Act:
+(1) "Consumer" means a natural person who is a permanent or temporary resident of the State of Veridia acting in an individual or household context.
+(2) "Controller" means any natural or legal person, public authority, or commercial enterprise that, alone or jointly with others, determines the purposes and means of processing personal data.
+(3) "Personal Data" means any information that identifies, relates to, describes, or is reasonably capable of being linked directly or indirectly to a particular consumer or household, including biometric records, geolocation histories, financial identifiers, and behavioral profiles.
+(4) "Sensitive Data" means personal data revealing racial or ethnic origin, religious beliefs, medical diagnoses, genetic markers, precise geolocation within a radius of five hundred meters, or the personal data of a known minor under the age of sixteen.
+(5) "Data Breach" means the unauthorized acquisition, access, disclosure, or destruction of unencrypted personal data that compromises the security, confidentiality, or integrity of information maintained by a controller.
+
+SECTION 3. LAWFUL BASIS AND CONSENT REQUIREMENTS
+(a) A controller shall not collect or process personal data unless the collection is strictly necessary for a specified, explicit, and legitimate purpose disclosed to the consumer at or before the point of collection.
+(b) Processing of sensitive data is strictly prohibited unless the controller has obtained the consumer's affirmative, opt-in, and revocable consent prior to processing.
+(c) Silence, pre-checked boxes, or continued use of a digital service after passive notice shall not constitute valid consent under this Act.
+
+SECTION 4. CONSUMER RIGHTS
+Every consumer in the State of Veridia shall have the right to:
+(a) Access: Confirm whether a controller is processing their personal data and obtain a portable, machine-readable copy of such data within thirty (30) calendar days of a verified request.
+(b) Rectification: Require the correction of inaccurate or incomplete personal data without undue delay.
+(c) Erasure: Request the permanent deletion of personal data provided by or obtained about the consumer, subject to statutory retention obligations for tax, public health, or ongoing judicial proceedings.
+(d) Opt-Out of Automated Profiling: Refuse to be subjected to decisions based solely on automated processing, including algorithmic credit scoring or employment screening, that produce legal or similarly significant effects.
+
+SECTION 5. DATA SECURITY AND BREACH NOTIFICATION
+(a) Every controller shall implement and maintain reasonable administrative, technical, and physical safeguards appropriate to the volume and sensitivity of the personal data it holds, including end-to-end encryption at rest and in transit.
+(b) In the event of a confirmed data breach affecting five hundred (500) or more residents of Veridia, the controller shall notify both the Veridia Office of Data Governance and all affected consumers no later than seventy-two (72) hours after discovery of the breach.
+(c) The notification shall describe the nature of the incident, the categories of compromised data, the remedial measures taken, and clear instructions for consumers to protect themselves against identity theft.
+
+SECTION 6. ENFORCEMENT AND PENALTIES
+(a) The Attorney General of the State of Veridia and the Veridia Office of Data Governance shall have concurrent authority to investigate alleged violations of this Act.
+(b) Any controller found in violation of this Act shall be subject to a civil penalty of up to five thousand dollars ($5,000) per unintentional violation and up to fifteen thousand dollars ($15,000) per intentional or reckless violation.
+(c) Where a controller fails to cure a notified violation within forty-five (45) days, or where a data breach results from gross negligence in maintaining basic security controls, affected consumers may bring a private right of action for statutory damages of not less than two hundred fifty dollars ($250) and not more than two thousand dollars ($2,000) per consumer per incident, or actual damages, whichever is greater.
+
+SECTION 7. SEVERABILITY AND EFFECTIVE DATE
+(a) If any provision of this Act or its application to any person or circumstance is held invalid by a court of competent jurisdiction, the remainder of the Act shall not be affected.
+(b) This Act shall take effect on January 1, 2026.
